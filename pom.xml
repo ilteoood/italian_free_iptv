@@ -35,7 +35,7 @@
         <dependency>
             <groupId>io.lindstrom</groupId>
             <artifactId>m3u8-parser</artifactId>
-            <version>0.18</version>
+            <version>0.30</version>
         </dependency>
         <dependency>
             <groupId>com.google.code.gson</groupId>
